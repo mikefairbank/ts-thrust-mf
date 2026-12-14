@@ -4,7 +4,7 @@ This is a fork of James Randall's Typescript port of Thrust.  I have fixed numer
 
 [Play fixed version online here](https://mikefairbank.github.io/ts-thrust-mf/)
 
-Below is the original Readme text for James Randell's version:
+Below is the original Readme text for James Randall's version:
 
 # Thrust
 
