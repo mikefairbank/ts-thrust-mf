@@ -387,6 +387,7 @@ async function startGame() {
           keys.clear();
           title.active = false;
           demo.active = false;
+          game = createGame(levels[0], 0);
           sounds.resume();
           startTeleport(game, false);
         } else {
