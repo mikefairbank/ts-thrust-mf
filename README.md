@@ -1,5 +1,13 @@
 # Thrust
 
+This is a fork of James Randall's Typescript port of Thrust.  I have fixed numerous bugs to try to make the game play much closer to the original games.  The main improvement is that difficulty progression is now correct, and many graphical glitches and collision issues are fixed.  See the commit history for fuller details.
+
+[Play fixed version online here](https://mikefairbank.github.io/ts-thrust-mf/)
+
+Below is the original Readme text for James Randell's version:
+
+# Thrust
+
 [Play online here](https://www.jamesdrandall.com/thrust/)
 
 A TypeScript recreation of **Thrust** (BBC Micro, 1986) by **Jeremy C. Smith**, built with HTML5 Canvas and Vite.
